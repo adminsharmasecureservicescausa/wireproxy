@@ -1,12 +1,5 @@
 name: Build
-on:
-  push:
-    branches:
-      - '**'
-  pull_request:
-    branches:
-      - '**'
-
+on: workflow_dispatch
 jobs:
   windowsAmd64Build:
     name: Build Windows amd64 Version
