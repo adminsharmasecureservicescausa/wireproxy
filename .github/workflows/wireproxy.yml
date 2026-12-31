@@ -1,11 +1,6 @@
 name: Cross compile WireProxy
 
-on:
-  workflow_dispatch:
-  create:
-     tags:
-       - v*
-
+on: workflow_dispatch
 jobs:
   WireProxy:
 
