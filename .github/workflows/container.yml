@@ -1,18 +1,5 @@
 name: Build container
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-
-  # Allow for manually running
-  workflow_dispatch:
-    inputs:
-      container_tag:
-        description: Tag for container
-        default: "latest"
-        required: true
-
+on: workflow_dispatch
 permissions:
   packages: write
 
